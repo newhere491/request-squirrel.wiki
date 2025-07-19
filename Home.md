@@ -56,7 +56,7 @@ Each of these returns a `Request` object that supports chaining.
 function onScriptLoad()
 {
     // Creating a GET Request
-    SqRequest.POST()
+    SqRequest.GET()
         .setURL("https://example.com")
         .setTag("get-request")
         .send();
